@@ -24,7 +24,7 @@
     }
   </script>
   <style>
-    * {
+- {
       border-radius: 0 !important;
     }
     body {
@@ -35,7 +35,7 @@
     }
   </style>
 
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5BQDG6HL"></script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KRQXCW8T"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -157,10 +157,12 @@
     const links = document.querySelectorAll('.nav-link');
 
     function setActiveRoute(routeName) {
-      const target = document.getElementById(`view-${routeName}`) ? routeName : 'home';
+      const target = (routeName !== 'home-2' && document.getElementById(`view-${routeName}`)) ? routeName : 'home';
 
       views.forEach(view => {
-        view.classList.toggle('hidden', view.id !== `view-${target}`);
+        const isHomeSection = target === 'home' && (view.id === 'view-home' || view.id === 'view-home-2');
+        const shouldShow = isHomeSection || view.id === `view-${target}`;
+        view.classList.toggle('hidden', !shouldShow);
       });
 
       links.forEach(link => {
