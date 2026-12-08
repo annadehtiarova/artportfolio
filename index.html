@@ -24,7 +24,6 @@
     }
   </script>
   <style>
-    /* Enforce pure anti-design defaults */
     * {
       border-radius: 0 !important;
     }
@@ -55,20 +54,17 @@
       <!-- Column 1: Visual Work -->
       <ul class="list-none min-w-[125px] space-y-[2px]">
         <li><a href="#home" data-route="works" class="nav-link hover:underline">Selected Works</a></li>
-        <!-- <li><a href="#installation" data-route="installation" class="nav-link hover:underline">Installation View</a></li> -->
         <li><a href="#exhibitions" data-route="exhibitions" class="nav-link hover:underline">Exhibitions</a></li>
       </ul>
 
       <!-- Column 2: Writing & Info -->
       <ul class="list-none min-w-[125px] space-y-[2px]">
-        <!-- <li><a href="#texts" data-route="texts" class="nav-link hover:underline">Texts &amp; Statement</a></li> -->
         <li><a href="#cv" data-route="cv" class="nav-link hover:underline">Biography</a></li>
         <li><a href="#contact" data-route="contact" class="nav-link hover:underline">Contact</a></li>
       </ul>
 
       <!-- Column 3: External Platforms -->
       <ul class="list-none min-w-[125px] space-y-[2px]">
-        <!-- <li><a href="https://www.saatchiart.com/en-de/annadehtiarova" target="_blank" rel="noopener" class="hover:underline">Saatchi Art</a></li> -->
         <li><a href="https://instagram.com/anna.dehtiarova" target="_blank" rel="noopener" class="hover:underline">Instagram</a></li>
       </ul>
     </nav>
@@ -78,7 +74,6 @@
   <main class="flex flex-col items-left gap-8">
     <section id="view-home" class="route-view max-w-[760px]">
       <figure>
-        <!-- Replace src with your actual photograph or video embed -->
         <div class="w-full aspect-[4/3] bg-[#0a0a0a] overflow-hidden relative flex items-center justify-center">
           <img 
             src="images/gallery-1.jpg" 
@@ -93,9 +88,8 @@
       </figure>
     </section>
 
-    <section id="view-home" class="route-view max-w-[760px]">
+    <section id="view-home-2" class="route-view max-w-[760px]">
       <figure>
-        <!-- Replace src with your actual photograph or video embed -->
         <div class="w-full aspect-[4/3] bg-[#0a0a0a] overflow-hidden relative flex items-center justify-center">
           <img 
             src="images/gallery-5.jpg" 
@@ -110,77 +104,16 @@
       </figure>
     </section>
 
-    <!-- VIEW: SELECTED WORKS (Vertical uncropped scroll) -->
+    <!-- VIEW: SELECTED WORKS -->
     <section id="view-works" class="route-view hidden max-w-[720px] space-y-24 pb-20">
       <p>Coming soon</p>
-      <!-- <article>
-        <img 
-          src="images/selected-1.png" 
-          alt="Surface Study I, 2026" 
-          class="w-full h-auto block"
-        />
-        <p class="mt-2 text-caption text-[#444444]">
-          Surface Study I, 2026 — Digital C-print, 50 &times; 70 cm, Edition of 5
-        </p>
-      </article>
-
-      <article class="max-w-[480px]">
-        <img 
-          src="images/selected-2.png" 
-          alt="Industrial Membrane, 2026" 
-          class="w-full h-auto block"
-        />
-        <p class="mt-2 text-caption text-[#444444]">
-          Industrial Membrane (Berlin), 2026 — Archival pigment print, 30 &times; 40 cm
-        </p>
-      </article>
-
-      <article>
-        <img 
-          src="images/selected-3.png" 
-          alt="Refraction No. 12, 2026" 
-          class="w-full h-auto block"
-        />
-        <p class="mt-2 text-caption text-[#444444]">
-          Refraction No. 12, 2026 — Archival pigment print, 50 &times; 70 cm
-        </p>
-      </article> -->
     </section>
 
-   
     <section id="view-installation" class="route-view hidden max-w-[1100px] pb-24">
       <p class="mb-10 text-caption text-[#444444]">
         Studio &amp; Exhibition Wall Configurations, Berlin, 2026
       </p>
-
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-y-12 md:gap-x-8 items-start">
-        <figure class="md:col-span-5">
-          <img 
-            src="" 
-            alt="Study 01" 
-            class="w-full h-auto block"
-          />
-          <figcaption class="mt-1.5 text-caption text-[#444444]">01. Untitled, 2026 (50 &times; 70 cm)</figcaption>
-        </figure>
-
-        <figure class="md:col-span-3 md:mt-24">
-          <img 
-            src="" 
-            alt="Study 02" 
-            class="w-full h-auto block"
-          />
-          <figcaption class="mt-1.5 text-caption text-[#444444]">02. Detail, 2026 (20 &times; 30 cm)</figcaption>
-        </figure>
-
-        <figure class="md:col-span-4 md:mt-6">
-          <img 
-            src="" 
-            alt="Study 03" 
-            class="w-full h-auto block"
-          />
-          <figcaption class="mt-1.5 text-caption text-[#444444]">03. Chromatic Field, 2026 (40 &times; 50 cm)</figcaption>
-        </figure>
-      </div>
+      <!-- Grid content -->
     </section>
 
     <!-- VIEW: EXHIBITIONS -->
@@ -191,18 +124,11 @@
           <li>11 – 13 December 2026 — <a href="https://piccoli.art" class="underline">PICCOLI</a>, art auction and art installation at Wilhelm Hallen, group exhibition with 200+ artists, Berlin </li>
         </ul>
       </div>
-
-      
     </section>
 
     <!-- VIEW: TEXTS & STATEMENT -->
     <section id="view-texts" class="route-view hidden max-w-[520px] space-y-4 leading-[1.45]">
-      <p>
-        Working exclusively with experimental and abstract photography, my practice investigates the hidden visual structures embedded within everyday industrial and commercial environments.
-      </p>
-      <p>
-        Using a handheld smartphone camera as an unobtrusive observational tool in public spaces across Berlin, I isolate micro-textures, synthetic surfaces, light refractions, and material wear. Through post-production transformation, these mundane fragments are stripped of their original scale and function, emerging as autonomous color fields and painterly abstractions.
-      </p>
+      <p>Working exclusively with experimental and abstract photography...</p>
     </section>
 
     <!-- VIEW: BIOGRAPHY & CV -->
@@ -213,15 +139,6 @@
       <div>
         <p>Anna Dehtiarova is an artist who lives and works in Berlin, Germany.</p>
       </div>
-
-      <div>
-        <p class="mb-2">Practice &amp; Background</p>
-        <ul class="space-y-1">
-          <li>2026 – Present — Abstract Photography and Digital Art, Berlin</li>
-          <li>2022 – Present — Digital Design, Berlin</li>
-          <li>2015 – 2022 — Digital Design, Kyiv</li>
-        </ul>
-      </div>
     </section>
 
     <!-- VIEW: CONTACT -->
@@ -229,11 +146,8 @@
       <p>Studio Berlin</p>
       <p>
         For print inquiries, exhibition proposals, and available editions:<br />
-        <a href="mailto:studio@example.com" class="underline">anna.dehtiarova@gmail.com</a>
+        <a href="mailto:anna.dehtiarova@gmail.com" class="underline">anna.dehtiarova@gmail.com</a>
       </p>
-      <!-- <p class="pt-2">
-        Available works: <a href="https://www.saatchiart.com" target="_blank" rel="noopener" class="underline">Saatchi Art</a>
-      </p> -->
     </section>
 
   </main>
@@ -259,9 +173,25 @@
       setActiveRoute(hash || 'home');
     });
 
-    // Initialize on load
     const initialHash = window.location.hash.replace('#', '');
     setActiveRoute(initialHash || 'home');
+
+    document.addEventListener('click', (event) => {
+      const link = event.target.closest('a');
+      if (!link) return;
+
+      const href = link.getAttribute('href') || '';
+      const isExternal = href.startsWith('http') && !href.includes(window.location.hostname);
+
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'portfolio_link_click',
+        link_text: link.textContent.trim(),
+        link_url: href,
+        link_route: link.dataset.route || null,
+        is_external: isExternal
+      });
+    });
   </script>
 
 </body>
